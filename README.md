@@ -16,6 +16,7 @@ To Simulate R2R-Ladder DAC using Op-amp
  
 
   **CIRCUIT DIAGRAM**
+<img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/0078e573-5fba-4bde-8c1a-66db1a5ccb12" />
 
 
   **Output waveform**
